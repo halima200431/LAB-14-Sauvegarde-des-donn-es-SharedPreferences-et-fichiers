@@ -36,6 +36,12 @@ L'application propose une interface "Dashboard" permettant de tester :
 1. Cloner le projet dans Android Studio.
 2. Synchroniser Gradle (nécessite le SDK 36 pour la compilation).
 3. Lancer sur un émulateur ou un appareil physique (Min SDK 24).
+   
+## DEMO
+
+
+https://github.com/user-attachments/assets/565bc498-7857-4ca5-bf9c-4b9fd2dcf167
+
 
 ---
 *Projet réalisé dans le cadre du LAB 14 sur la sécurité et le stockage des données.*
